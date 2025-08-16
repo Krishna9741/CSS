@@ -1,0 +1,13 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));    (it is more important in interview)
+    padding: 20px;
+}
+
+.product {
+    background-color: yellow;
+    border:1px blue solid;
+    padding: 20px;
+    font-weight: bold;
+    text-align: center;
+}
